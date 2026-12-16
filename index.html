@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corridor Priority Board</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="projects.js"></script>
+<script defer src="board.js"></script>
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">STAKEHOLDER WORKSHOP</p>
+<h1>Corridor Priority Board</h1>
+<p>Choose which projects to implement in each timeframe. The board shows when supporting work could start.</p>
+<div class="toolbar"><button type="button" id="export">Download results (CSV)</button><button type="button" id="clear">Clear selections</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+</header>
+<section class="panel" aria-labelledby="implementation-title">
+<h2 id="implementation-title">1. Selected projects</h2>
+<p>Drag a project into a timeframe or use its <strong>Move to</strong> menu. Only these projects count toward the slot limits.</p>
+<div class="grid" id="implementation"></div>
+</section>
+<section class="panel development" aria-labelledby="development-title">
+<h2 id="development-title">2. Project development activities</h2>
+<p>These cards update automatically. Match project IDs to the selections above. Activities show when work could start and do not use implementation slots.</p>
+<div class="grid" id="development"></div>
+</section>
+<section class="panel" aria-labelledby="pool-title">
+<h2 id="pool-title">Project pool</h2>
+<p>Choose from these candidates or return a selected project here to free up a slot.</p>
+<div id="pool"></div>
+</section>
+<footer id="disclaimer"></footer>
+<noscript>This board requires JavaScript to move projects and update the timeline.</noscript>
+</main>
+</body>
+</html>
